@@ -1,0 +1,598 @@
+/* ===================================
+   DYNAMIC CONSULTANTS - STYLE.CSS
+   Mtindo wa Professional White & Black
+   ==================================== */
+
+/* VARIABLES - RANGI ZA KAMPUNI */
+:root {
+    --color-primary: #000000;      /* Nyeusi - Primary */
+    --color-secondary: #1A1A1A;    /* Nyeusi ya giza */
+    --color-light: #F8F9FA;        /* Kijivu nyepesi */
+    --color-white: #FFFFFF;        /* Nyeupe */
+    --color-dark: #000000;         /* Nyeusi */
+    --color-gray: #555555;         /* Kijivu */
+    --color-gray-light: #CCCCCC;   /* Kijivu nyepesi */
+    --color-success: #34D399;      /* Kijani - WhatsApp */
+    
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --spacing: 16px;
+}
+
+/* RESET NA MSINGI */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    color: var(--color-dark);
+    background-color: var(--color-white);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background: linear-gradient(135deg, #FFFFFF 0%, #F8F9FA 100%);
+    color: #000000;
+    padding: 50px 0;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+    border-bottom: 3px solid #000000;
+}
+
+.header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="white" opacity="0.05"/><circle cx="80" cy="80" r="2" fill="white" opacity="0.05"/></svg>');
+    pointer-events: none;
+}
+
+.logo {
+    position: relative;
+    z-index: 1;
+}
+
+.logo h1 {
+    font-size: 3.2rem;
+    font-weight: 900;
+    margin-bottom: 8px;
+    letter-spacing: -2px;
+    color: #000000;
+    font-family: 'Arial Black', sans-serif;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #333333;
+    letter-spacing: 1px;
+    font-style: italic;
+}
+
+/* ===== NAVIGATION ===== */
+.navbar {
+    background-color: var(--color-white);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-bottom: 3px solid #000000;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: var(--color-dark);
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+    padding: 8px 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.nav-menu a:hover {
+    color: #000000;
+    border-bottom: 3px solid #000000;
+    background-color: #F8F9FA;
+    border-radius: 4px;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    background: linear-gradient(135deg, #FFFFFF 0%, #F0F4F8 100%);
+    color: #000000;
+    padding: 120px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 2px solid #E0E0E0;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(0,0,0,0.02) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 25px;
+    line-height: 1.4;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+    color: #000000;
+    font-family: 'Georgia', serif;
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    margin-bottom: 35px;
+    color: #333333;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.9;
+    font-weight: 400;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    display: inline-block;
+    padding: 14px 45px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary {
+    background-color: #000000;
+    color: #FFFFFF;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border: 2px solid #000000;
+}
+
+.btn-primary:hover {
+    background-color: #333333;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: #333333;
+}
+
+.btn-whatsapp {
+    background-color: var(--color-success);
+    color: var(--color-white);
+    font-size: 1.1rem;
+    padding: 16px 55px;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1FA77F;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(52, 211, 153, 0.4);
+}
+
+/* ===== ABOUT SECTION ===== */
+.about {
+    background-color: var(--color-light);
+    padding: 80px 0;
+}
+
+.about h2,
+.services h2,
+.contact h2 {
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    color: #000000;
+    text-align: center;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+    position: relative;
+    padding-bottom: 20px;
+    font-family: 'Georgia', serif;
+}
+
+.about h2::after,
+.services h2::after,
+.contact h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background: #000000;
+    border-radius: 2px;
+}
+
+.about > .container > p {
+    font-size: 1.08rem;
+    color: #333333;
+    margin-bottom: 20px;
+    line-height: 2;
+    text-align: justify;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 400;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.feature {
+    background-color: var(--color-white);
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border-top: 5px solid #000000;
+    position: relative;
+}
+
+.feature::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(0,0,0,0.01) 0%, transparent 100%);
+    border-radius: 10px;
+    pointer-events: none;
+}
+
+.feature:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.feature h3 {
+    color: #000000;
+    font-size: 1.45rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.feature p {
+    color: var(--color-gray);
+    font-size: 0.98rem;
+    line-height: 1.7;
+}
+
+/* ===== SERVICES SECTION ===== */
+.services {
+    padding: 80px 0;
+    background-color: var(--color-white);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+    margin-top: 50px;
+}
+
+.service-card {
+    background: var(--color-white);
+    padding: 45px 30px;
+    border-radius: 10px;
+    text-align: center;
+    border-left: 5px solid #000000;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(0,0,0,0.02) 0%, transparent 100%);
+    pointer-events: none;
+}
+
+.service-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    border-left: 5px solid #000000;
+}
+
+.service-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.service-card h3 {
+    color: #000000;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.service-card p {
+    color: var(--color-gray);
+    font-size: 0.98rem;
+    line-height: 1.7;
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact {
+    background-color: var(--color-light);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.contact > .container > p {
+    font-size: 1.15rem;
+    color: var(--color-gray);
+    margin-bottom: 50px;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+    margin-bottom: 50px;
+}
+
+.contact-item {
+    background-color: var(--color-white);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border-top: 5px solid #000000;
+    position: relative;
+}
+
+.contact-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(0,0,0,0.01) 0%, transparent 100%);
+    border-radius: 10px;
+    pointer-events: none;
+}
+
+.contact-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.contact-item h3 {
+    color: #000000;
+    font-size: 1.35rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.contact-item p {
+    color: var(--color-gray);
+    font-size: 1rem;
+}
+
+.contact-item a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.contact-item a:hover {
+    color: #333333;
+    text-decoration: underline;
+}
+
+.whatsapp-button {
+    margin-top: 35px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: linear-gradient(135deg, #F8F9FA 0%, #FFFFFF 100%);
+    color: #000000;
+    padding: 40px 0;
+    text-align: center;
+    font-size: 0.98rem;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.08);
+    border-top: 3px solid #000000;
+    font-weight: 500;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Simu ndogo (320px - 768px) */
+@media (max-width: 768px) {
+    .logo h1 {
+        font-size: 2rem;
+    }
+
+    .tagline {
+        font-size: 0.9rem;
+    }
+
+    .nav-menu {
+        gap: 10px;
+    }
+
+    .nav-menu a {
+        font-size: 0.85rem;
+        padding: 6px 12px;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .about h2,
+    .services h2,
+    .contact h2 {
+        font-size: 2rem;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .contact-info {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .feature,
+    .contact-item {
+        padding: 30px;
+    }
+
+    .service-card {
+        padding: 35px 25px;
+    }
+
+    .btn {
+        padding: 12px 35px;
+        font-size: 0.9rem;
+    }
+
+    .btn-whatsapp {
+        padding: 14px 40px;
+        font-size: 1rem;
+    }
+
+    .about,
+    .services,
+    .contact {
+        padding: 60px 0;
+    }
+}
+
+/* Simu kubwa (769px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Kompyuta (1025px - zaidi) */
+@media (min-width: 1025px) {
+    .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-info {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ===== PRINT STYLES ===== */
+@media print {
+    .navbar {
+        display: none;
+    }
+
+    .hero {
+        padding: 20px 0;
+    }
+
+    body {
+        font-size: 12px;
+    }
+}
+
+/* ===== ACCESSIBILITY & ANIMATIONS ===== */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* Smooth focus states para sa accessibility */
+.nav-menu a:focus,
+.btn:focus,
+.contact-item a:focus {
+    outline: 2px solid #000000;
+    outline-offset: 2px;
+}
